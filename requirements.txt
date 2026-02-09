@@ -1,0 +1,5 @@
+numpy>=1.23
+rich>=14.1.0
+zarr>=2.16
+matplotlib>=3.7
+tqdm>=4.65
